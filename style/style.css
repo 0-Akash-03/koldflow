@@ -1,0 +1,132 @@
+/* Global Styles */
+
+  ::selection {
+    background: #ffcc00; /* highlight color */
+    color: #000;         /* text color inside selection */
+  }
+
+* {
+  margin: 0;
+  padding: 0;
+  padding-left: 0.5%;
+  box-sizing: border-box;
+}
+
+body {
+  background: #151515;
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.5;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 1.5rem 3rem;
+}
+
+.logo {
+  background: #fff;
+  color: #000;
+  font-weight: bold;
+  font-size: 1.5rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* Connector line */
+.connector {
+  flex: 1;              /* expand to fill space */
+  height: 1px;          /* thin horizontal line */
+  background: #333;     /* line color */
+  align-self: flex-end;   /* stick to bottom */
+  margin: 0;              /* remove gaps */
+}
+
+.nav {
+  display: flex;
+  align-items: flex-end;
+  margin-left: 0;         /* no gap */
+  padding-left: 0;        /* no padding */
+}
+
+.nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  border: 1px solid #333;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 90vh;
+  padding: 4rem 3rem;
+  position: relative;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.hero-content p {
+  color: #ded8d8;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.cta {
+  background: transparent;
+  border: 1px solid #FFFFFF;
+  color: #FFFFFF;
+  padding: 1.5rem 3rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta:hover {
+  background: #FFFFFF;
+  color: #000;
+}
+
+/* Decorative Icons */
+.icon {
+  position: absolute;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.icon img {
+  width: 500%;
+  height: 500%;
+}
+
+.top-left {
+  top: 10%;
+  left: 2.5%;
+}
+
+.bottom-right {
+  transform: rotate(180deg);
+  bottom: 15%;
+  right: 5%;
+}
