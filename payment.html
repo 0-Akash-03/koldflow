@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agency Website</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="stylesheet" href="style/section-2.css" />
+
+    <style>
+      .bank-transfer-btn {
+        background: transparent;
+        border: 1px solid #151515;
+        color: #151515;
+        padding: 1.5rem 3rem;
+        margin-top: 2rem;
+        font-size: 1.5rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .bank-transfer-btn:hover {
+        background: #151515;
+        color: #fff;
+      }
+    </style>
+
+    <script src="script/script.js" defer></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <a href="/"
+          ><img src="images/rbg-k.png" alt="logo" width="50" height="50"
+        /></a>
+      </div>
+      <div class="connector"></div>
+      <nav class="nav">
+        <a href="#">ROI Calculator</a>
+        <a href="#">Case Studies</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section style="text-align: center; margin: 2rem">
+      <div>
+        <h1>You can choose card or paypal to make the payment!</h1>
+      </div>
+    </section>
+
+    <!-- Paypal Link -->
+    <section style="margin-left: 25%">
+      <div id="paypal-button-container-P-3C9791789C9288633NCPUGRI"></div>
+      <script
+        src="https://www.paypal.com/sdk/js?client-id=Acq1kWGdjUyoeFV4LTOzRYH9ShQoKRq-MIhfwr-1TNtQ-ufIV3CCq2L6ApUg6XJc2ez4Cc6CyyJ4RZgG&vault=true&intent=subscription"
+        data-sdk-integration-source="button-factory"
+      ></script>
+      <script>
+        paypal
+          .Buttons({
+            style: {
+              shape: 'rect',
+              color: 'silver',
+              layout: 'vertical',
+              label: 'subscribe',
+            },
+            createSubscription: function (data, actions) {
+              return actions.subscription.create({
+                /* Creates the subscription */
+                plan_id: 'P-3C9791789C9288633NCPUGRI',
+              });
+            },
+            onApprove: function (data, actions) {
+              alert(data.subscriptionID); // You can add optional success message for the subscriber here
+            },
+          })
+          .render('#paypal-button-container-P-3C9791789C9288633NCPUGRI'); // Renders the PayPal button
+      </script>
+    </section>
+
+    <section style="text-align: center; margin: 2rem">
+      <p>
+        If Card is not working in your country - You can do direct bank
+        transfer.
+      </p>
+      <button
+        class="bank-transfer-btn"
+        onclick="window.location.href='https://wise.com/pay/r/3wgmGRM_-wof0Fk'"
+      >
+        Bank Transfer
+      </button>
+    </section>
+  </body>
+</html>

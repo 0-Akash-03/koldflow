@@ -1,4 +1,4 @@
 // Example: button click event
 document.querySelector(".cta").addEventListener("click", () => {
-  alert("Thanks for reaching out! We'll contact you soon.");
+  window.location.href = "https://cal.com/akash03/biz";
 });

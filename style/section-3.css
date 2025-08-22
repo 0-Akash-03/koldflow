@@ -1,0 +1,32 @@
+/* Third Section (Process Flow) */
+
+.flow-step {
+  padding: 0;
+  margin: 3rem;
+}
+
+.process-flow .container {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.flow-step h3 {
+  font-size: 1.7rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.flow-step p {
+  font-size: 1.1rem;
+  color: #444;
+  font-weight: 400;
+}
+
+.flow-image img {
+  width: 100%;
+  object-fit: contain;
+  padding: 0;
+  margin-top: 2rem;
+}

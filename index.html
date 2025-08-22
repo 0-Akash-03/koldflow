@@ -9,13 +9,18 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style/style.css" />
+    <link rel="stylesheet" href="style/section-2.css" />
+    <link rel="stylesheet" href="style/section-3.css" />
+    <link rel="stylesheet" href="style/footer.css" />
     <script src="script/script.js" defer></script>
   </head>
   <body>
     <!-- Header -->
     <header class="header">
       <div class="logo">
-        <img src="images/rbg-k.png" alt="logo" width="50" height="50" />
+        <a href="/"
+          ><img src="images/rbg-k.png" alt="logo" width="50" height="50"
+        /></a>
       </div>
       <div class="connector"></div>
       <nav class="nav">
@@ -31,7 +36,12 @@
         <p>
           Done-for-you call booking—so you can focus on closing, not chasing.
         </p>
-        <button class="cta">Contact us</button>
+        <button
+          class="cta"
+          onclick="window.location.href='https://cal.com/akash03/biz'"
+        >
+          Book a call
+        </button>
       </div>
 
       <!-- Decorative Icons -->
@@ -48,5 +58,146 @@
         />
       </div>
     </section>
+
+    <!-- System Flow Section -->
+    <section class="system-flow">
+      <div class="container">
+        <h2>System flow, done for you</h2>
+        <div class="flow-grid">
+          <div>
+            <img
+              src="images/section2/s-img-outbound str.png"
+              alt="Outbound strategy"
+            />
+            <p>Outbound strategy, optimized for you!</p>
+          </div>
+
+          <div>
+            <img
+              src="images/section2/s-img-data coll.png"
+              alt="Data collection and campaign setup"
+            />
+            <p>Data collection, campaign setup</p>
+          </div>
+
+          <div>
+            <img
+              src="images/section2/s-img-campaign.png"
+              alt="Campaign optimization"
+            />
+            <p>Campaign optimization, conversation management.</p>
+          </div>
+
+          <div>
+            <img
+              src="images/section2/s-img-quality calls.png"
+              alt="Quality call bookings"
+            />
+            <p>Quality call bookings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Third Section -->
+    <section class="process-flow">
+      <div class="container">
+        <!-- Block 1 -->
+        <div class="flow-step">
+          <h3>Outbound Strategy, Optimized for you!</h3>
+          <p>
+            We build a detailed strategy based on your ICP, offer and product!
+          </p>
+          <div class="flow-image">
+            <img
+              src="/images/section3/Outbound strategy - img.png"
+              alt="Outbound strategy"
+            />
+          </div>
+        </div>
+
+        <!-- Block 2 -->
+        <div class="flow-step">
+          <h3>Data collection, campaign setup!</h3>
+          <p>
+            We collect & enrich all quality data using multiple providers and
+            set up the campaigns for success!
+          </p>
+          <div class="flow-image">
+            <img
+              src="/images/section3/Data collection - img.png"
+              alt="Data collection"
+            />
+          </div>
+        </div>
+
+        <!-- Block 3 -->
+        <div class="flow-step">
+          <h3>Campaign optimization, conversation management!</h3>
+          <p>
+            We manage all the conversations and optimize the campaigns for the
+            better results.
+          </p>
+          <div class="flow-image">
+            <img
+              src="/images/section3/Campaign - Img.png"
+              alt="Campaign optimization"
+            />
+          </div>
+        </div>
+
+        <!-- Block 4 -->
+        <div class="flow-step">
+          <h3>Quality call bookings!</h3>
+          <p>
+            We book call for you without you doing anything from your side :)
+          </p>
+          <div class="flow-image">
+            <img
+              src="/images/section3/Quality call bookings - img.png"
+              alt="Call bookings"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ending-CTA">
+      <div class="last-line">
+        <h2>We promise. We deliver. Always.</h2>
+      </div>
+      <button
+        class="cta"
+        onclick="window.location.href='https://cal.com/akash03/biz'"
+      >
+        Book a call
+      </button>
+    </section>
   </body>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Top row -->
+      <div class="footer-top">
+        <!-- Logo -->
+        <div class="footer-logo">
+          <img src="/images/rbg-koldflow.png" alt="Koldflow Logo" />
+        </div>
+
+        <!-- Links -->
+        <ul class="footer-links">
+          <li><a href="https://cal.com/akash03/biz">Contact Us</a></li>
+          <li><a href="/terms-of-services.html">Terms of Services</a></li>
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="#">ROI Calculator</a></li>
+        </ul>
+      </div>
+
+      <!-- Bottom row -->
+      <div class="footer-bottom">
+        <p>© 2025 Koldflow Agency. All rights reserved!</p>
+      </div>
+    </div>
+  </footer>
 </html>

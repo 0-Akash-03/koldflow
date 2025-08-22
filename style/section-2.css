@@ -1,0 +1,37 @@
+/* System Flow Section */
+.system-flow {
+  padding: 3.8rem 3rem;
+  background: #fff;
+  text-align: center;
+}
+
+.system-flow .container {
+  margin: 0 auto;
+}
+
+.system-flow h2 {
+  font-size: 2rem;
+  text-align: left;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.flow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 50px;
+  padding-left: 0;
+}
+
+.flow-grid img {
+  width: 100%;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.flow-card p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #666666;
+  text-align: center;
+}
